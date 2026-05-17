@@ -1,0 +1,32 @@
+{
+  "name": "pie",
+  "displayName": "Pie",
+  "description": "Pie Language Support",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "pie",
+      "aliases": ["Pie Lang", "pie"],
+      "extensions": [".pie"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "pie",
+      "scopeName": "source.pie",
+      "path": "./syntaxes/pie.tmLanguage.json"
+    }],
+    "iconThemes": [
+      {
+        "id": "pie-icon-theme",
+        "label": "Pie File Icons",
+        "path": "./fileicons/pie-icon-theme.json"
+      }
+    ]
+  }
+}

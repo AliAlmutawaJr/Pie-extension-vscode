@@ -1,0 +1,20 @@
+{
+  "iconDefinitions": {
+    "file-pie": {
+      "iconPath": "./pie-icon.png"
+    }
+  },
+  "fileExtensions": {
+    "pie": "file-pie"
+  },
+  "light": {
+    "fileExtensions": {
+      "pie": "file-pie"
+    }
+  },
+  "highContrast": {
+    "fileExtensions": {
+      "pie": "file-pie"
+    }
+  }
+}
